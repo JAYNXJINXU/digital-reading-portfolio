@@ -4,7 +4,7 @@ export const jumbotronString = {
     mainHeader: 'Group 6 Digital Portfolio',
     names: 'Group 6 Indivial Outputs',
     whyDoThis: 'Why make one instead of using Google Sites?',
-    PPE: 'Personal and Professional Effectiveness Finals',
+    reflection: 'Group 6 Reflection',
     contentTest: 'Test',
     rootContent: '',
 }

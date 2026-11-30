@@ -16,7 +16,7 @@ export const individualFiles = import.meta.glob('../../content/individual/*.md',
     eager: true,
 }) as Record<string, string>
 
-export const PPEFiles = import.meta.glob('../../content/ppe/*.md', {
+export const reflectionFiles = import.meta.glob('../../content/reflection/*.md', {
     query: '?raw',
     import: 'default',
     eager: true,

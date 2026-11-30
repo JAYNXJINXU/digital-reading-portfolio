@@ -1,4 +1,4 @@
-import { blogFiles, contentFiles, individualFiles, PPEFiles, whyFiles, testFiles } from './glob'
+import { blogFiles, contentFiles, individualFiles, reflectionFiles, whyFiles, testFiles } from './glob'
 import { getAllContent, type PostMeta } from './content'
 import { jumbotronRouterString, jumbotronString } from '@/composables/strings'
 
@@ -7,7 +7,7 @@ export const contentFilesByEntry = {
     blog: blogFiles,
     individual: individualFiles,
     why: whyFiles,
-    ppe: PPEFiles,
+    reflection: reflectionFiles,
     test: testFiles,
 } as const
 
@@ -53,9 +53,9 @@ const cardSpecs = [
     },
     {
         id: 'ppe',
-        entry: 'ppe',
+        entry: 'reflection',
         slug: 'ppe',
-        heading: jumbotronString.PPE,
+        heading: jumbotronString.reflection,
         button: jumbotronRouterString.content,
     },
     {
