@@ -67,6 +67,7 @@ export const aboutString = {
     githubRepo: {
         id: 6,
         img: 'https://img.icons8.com/?size=100&id=12599&format=png&color=000000',
+        alt: 'github repo',
         title: 'Github Repo',
         link: 'https://github.com/JAYNXJINXU/digital-reading-portfolio',
     }
